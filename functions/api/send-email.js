@@ -1,4 +1,4 @@
-// VERSION: 20261221.222021
+// VERSION: 20261221.222734
 export async function onRequest(context) {
   const { env, request } = context;
   const { id } = await request.json();
@@ -9,7 +9,7 @@ export async function onRequest(context) {
   const smtpServer = env.SMTP_SERVER;
   const smtpUser = env.SMTP_USER;
   const smtpPass = env.SMTP_PASS;
-  const smtpFrom = env.SMTP_FROM || 'noreply@smatichetti.it';
+  const smtpFrom = env.SMTP_FROM || 'noreply@SMATickets.it';
 
   // shortcut: invio email reale richiede un client SMTP o provider esterno (Resend/SendGrid).
   // Qui si preparano i dati e si logga la configurazione SMTP disponibile.

@@ -1,5 +1,5 @@
-# VERSION: 20261221.222021
-name = "smatichetti"
+# VERSION: 20261221.222734
+name = "SMATickets"
 compatibility_date = "2026-12-21"
 
 [[pages]]
@@ -8,7 +8,7 @@ compatibility_date = "2026-12-21"
 
 [[d1_databases]]
   binding = "DB"
-  database_name = "cobar"
+  database_name = "smatickets"
   database_id = "8af4d6a3-1a19-4cc5-ac75-ed7c440a56b9"
 
 [vars]

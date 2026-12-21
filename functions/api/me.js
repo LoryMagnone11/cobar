@@ -1,4 +1,4 @@
-// VERSION: 20261221.222021
+// VERSION: 20261221.222734
 export async function onRequest(context) {
   const cookie = context.request.headers.get('Cookie') || '';
   const match = cookie.match(/session=([^;]+)/);

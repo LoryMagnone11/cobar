@@ -1,12 +1,12 @@
 {
-  "_version": "20261221.222021",
+  "_version": "20261221.222734",
   "smtp": {
     "server": "smtp.example.com",
     "port": 587,
     "secure": false,
     "user": "TUO_SMTP_USER",
     "pass": "TUO_SMTP_PASSWORD",
-    "from": "noreply@smatichetti.it"
+    "from": "noreply@SMATickets.it"
   },
   "note": "Template di configurazione SMTP. Le credenziali reali NON vanno qui: inseriscile esclusivamente in variabili d'ambiente su Cloudflare Pages (SMTP_SERVER, SMTP_USER, SMTP_PASS, SMTP_FROM). Non committare mai password reali nel repository."
 }

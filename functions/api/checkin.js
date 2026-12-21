@@ -1,4 +1,4 @@
-// VERSION: 20261221.222021
+// VERSION: 20261221.222734
 export async function onRequest(context) {
   const { env, request } = context;
   const { qr } = await request.json();

@@ -1,6 +1,6 @@
-# VERSION: 20261221.222021
+# VERSION: 20261221.222734
 
-# Installazione smatichetti
+# Installazione SMATickets
 
 ## Prerequisiti
 - [Node.js](https://nodejs.org/)
@@ -16,13 +16,13 @@ npm install
 
 ## 2. Crea il database D1
 ```bash
-npx wrangler d1 create smatichetti
+npx wrangler d1 create smatickets
 ```
 Copia il `database_id` stampato in `wrangler.toml` al campo `database_id` della sezione `[[d1_databases]]`.
 
 ## 3. Applica lo schema
 ```bash
-npx wrangler d1 execute smatichetti --file=./schema.sql
+npx wrangler d1 execute smatickets --file=./schema.sql
 ```
 (oppure usa le migration in `migrations/0001_initial.sql`)
 
@@ -49,4 +49,4 @@ git push origin main
 Connetti il repository a Cloudflare Pages; il build usa `functions/` e `public/`.
 
 ## Versione
-`20261221.222021` (presente in ogni file del progetto).
+`20261221.222734` (presente in ogni file del progetto).
