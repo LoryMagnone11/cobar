@@ -1,4 +1,4 @@
-// VERSION: 20261221.214256
+// VERSION: 20261221.222021
 export async function onRequest(context) {
   const { env } = context;
   const tickets = (await env.DB.prepare('SELECT * FROM tickets ORDER BY created_at DESC').all()).results || [];

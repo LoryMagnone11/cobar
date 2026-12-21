@@ -1,6 +1,6 @@
-# VERSION: 20261221.220459
+# VERSION: 20261221.222021
 
-# SMAtickets
+# smatichetti
 
 Applicazione per la distribuzione di biglietti teatrali su **Cloudflare Pages + Functions + D1 (SQLite)**.
 
@@ -35,7 +35,7 @@ Applicazione per la distribuzione di biglietti teatrali su **Cloudflare Pages + 
 | GET | `/api/allowed-emails` | Email abilitate al backend |
 
 ## Versione
-Formato: `<anno><mese><giorno>.<ora><minuto><secondo>` → `20261221.220459`. Presente in ogni file del progetto.
+Formato: `<anno><mese><giorno>.<ora><minuto><secondo>` → `20261221.222021`. Presente in ogni file del progetto.
 
 ## Database
 D1 gratuito di Cloudflare. Schema in `schema.sql` e `migrations/0001_initial.sql`.

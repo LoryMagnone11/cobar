@@ -1,4 +1,4 @@
-// VERSION: 20261221.214256
+// VERSION: 20261221.222021
 export async function onRequest() {
   return new Response(JSON.stringify({ ok: true }), { headers: { 'Content-Type': 'application/json', 'Set-Cookie': 'session=; Path=/; Max-Age=0' } });
 }

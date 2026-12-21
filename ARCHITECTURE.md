@@ -1,6 +1,6 @@
-# VERSION: 20261221.220459
+# VERSION: 20261221.222021
 
-# Architettura SMAtickets
+# Architettura smatichetti
 
 ## Panoramica
 Applicazione per la distribuzione di biglietti teatrali su **Cloudflare Pages + Functions + D1 (SQLite)**.
@@ -80,4 +80,4 @@ Tabelle:
 - `locks`: seat_row, seat_col, locked_until (scadenza blocco 15 minuti)
 
 ## Versioning
-Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261221.220459`.
+Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261221.222021`.
