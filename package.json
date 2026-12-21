@@ -1,7 +1,7 @@
-// VERSION: 20261221.222958
+// VERSION: 20261221.224025
 {
   "name": "SMATickets",
-  "version": "20261221.222958",
+  "version": "20261221.224025",
   "private": true,
   "description": "Distribuzione biglietti teatro con Cloudflare Pages, Functions e D1",
   "scripts": {

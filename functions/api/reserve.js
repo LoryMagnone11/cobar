@@ -1,4 +1,4 @@
-// VERSION: 20261221.222958
+// VERSION: 20261221.224025
 export async function onRequest(context) {
   const { env, request, sessionEmail } = context;
   const { row, col, name = 'Backend', surname = 'Prenotazione', email = sessionEmail, phone = '-' } = await request.json();
