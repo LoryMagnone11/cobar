@@ -1,4 +1,4 @@
-# VERSION: 20261221.222734
+# VERSION: 20261221.222958
 name = "SMATickets"
 compatibility_date = "2026-12-21"
 
@@ -9,7 +9,7 @@ compatibility_date = "2026-12-21"
 [[d1_databases]]
   binding = "DB"
   database_name = "smatickets"
-  database_id = "8af4d6a3-1a19-4cc5-ac75-ed7c440a56b9"
+  database_id = "686fc6b5-3a0b-4e6d-adb9-71c3ccdf1cf1"
 
 [vars]
   EVENT_TITLE = "Spettacolo a Teatro"

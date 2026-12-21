@@ -1,4 +1,4 @@
-// VERSION: 20261221.222734
+// VERSION: 20261221.222958
 export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);

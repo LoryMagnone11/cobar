@@ -1,4 +1,4 @@
-// VERSION: 20261221.222734
+// VERSION: 20261221.222958
 export async function onRequest(context) {
   const { env, request } = context;
   if (request.method === 'DELETE') {
