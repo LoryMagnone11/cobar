@@ -1,0 +1,61 @@
+<!-- VERSION: 20261221.214256 -->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backend - SMAtickets</title>
+  <link rel="stylesheet" href="/css/layout.css">
+</head>
+<body>
+  <header>
+    <h1>SMAtickets <span style="font-weight:400;font-size:0.8rem">Backend</span></h1>
+    <nav>
+      <a href="/index.html">Home</a>
+      <span id="user"></span>
+      <a id="btnLogout" style="margin-left:1rem">Esci</a>
+    </nav>
+  </header>
+  <main>
+    <div id="authBox" class="auth card">
+      <h2>Login backend</h2>
+      <div id="flash"></div>
+      <p>Accedi con Google. Email abilitate: <code id="emails"></code></p>
+      <button id="btnGoogle">Accedi con Google</button>
+      <p style="font-size:0.8rem;color:var(--muted);margin-top:1rem">In sviluppo: inserisci un'email abilitata e premi login.</button>
+      <input id="inpEmail" placeholder="email" type="email">
+      <button id="btnDevLogin" class="secondary">Login sviluppo</button>
+    </div>
+    <div id="appBox" style="display:none">
+      <section class="card">
+        <h2>Posti a sedere</h2>
+        <div class="legend">
+          <span><span class="swatch" style="background:#e8f5e9"></span>Libero</span>
+          <span><span class="swatch" style="background:#fff176; border-color:#fb8c00"></span>In selezione</span>
+          <span><span class="swatch" style="background:#ffcdd2"></span>Bloccato</span>
+          <span><span class="swatch" style="background:#43a047"></span>Occupato</span>
+        </div>
+        <div class="grid" id="grid"></div>
+        <div style="display:flex; gap:0.5rem; margin-top:0.5rem">
+          <button id="btnRelease">Rilassa selezionati</button>
+          <button id="btnReserve">Prenota selezionati</button>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Biglietti prenotati</h2>
+        <table>
+          <thead><tr><th>Biglietto</th><th>Posto</th><th>Nominativo</th><th>Stato</th><th>Azioni</th></tr></thead>
+          <tbody id="ticketsBody"></tbody>
+        </table>
+      </section>
+      <section class="card">
+        <h2>Check-in biglietto (QR)</h2>
+        <input id="inpQr" placeholder="Inserisci o scansiona QR" type="text">
+        <button id="btnCheckin">Check-in</button>
+        <div id="qrMsg"></div>
+      </section>
+    </div>
+  </main>
+  <script src="/js/backend.js"></script>
+</body>
+</html>

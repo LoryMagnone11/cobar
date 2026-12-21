@@ -1,0 +1,35 @@
+<!-- VERSION: 20261221.214256 -->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scegli posto - SMAtickets</title>
+  <link rel="stylesheet" href="/css/layout.css">
+</head>
+<body>
+  <header>
+    <h1>SMAtickets</h1>
+    <nav>
+      <a href="/index.html">Home</a>
+      <a href="/backend.html">Backend</a>
+    </nav>
+  </header>
+  <main>
+    <div class="card">
+      <h2>Scegli il tuo posto</h2>
+      <p id="msg"></p>
+      <div class="legend">
+        <span><span class="swatch" style="background:#e8f5e9"></span>Libero</span>
+        <span><span class="swatch" style="background:#fff176; border-color:#fb8c00"></span>Selezionato</span>
+        <span><span class="swatch" style="background:#ffcdd2"></span>Bloccato 15 min</span>
+        <span><span class="swatch" style="background:#43a047"></span>Occupato</span>
+      </div>
+      <div class="grid" id="grid"></div>
+      <button id="btnLock" disabled>Blocca selezionati (15 min)</button>
+      <button id="btnCheckout" class="secondary" disabled>Procedi al checkout</button>
+    </div>
+  </main>
+  <script src="/js/seats.js"></script>
+</body>
+</html>

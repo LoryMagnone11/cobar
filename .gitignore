@@ -1,0 +1,6 @@
+# VERSION: 20261221.214256
+.node_modules/
+.wrangler/
+dev.vars
+.dist/
+.build/

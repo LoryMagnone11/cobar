@@ -1,0 +1,55 @@
+<!-- VERSION: 20261221.214256 -->
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - SMAtickets</title>
+  <link rel="stylesheet" href="/css/layout.css">
+</head>
+<body>
+  <header>
+    <h1>SMAtickets</h1>
+    <nav><a href="/index.html">Home</a></nav>
+  </header>
+  <main>
+    <div class="card auth">
+      <h2>Checkout</h2>
+      <div id="msg"></div>
+      <form id="form">
+        <label>Nome</label><input id="name" required>
+        <label>Cognome</label><input id="surname" required>
+        <label>Email</label><input id="email" type="email" required>
+        <label>Telefono</label><input id="phone" required>
+        <button type="submit">Conferma prenotazione</button>
+      </form>
+      <div id="result" style="display:none;margin-top:1rem"></div>
+    </div>
+  </main>
+  <script>
+// VERSION: 20261221.214256
+const form = document.getElementById('form');
+const msg = document.getElementById('msg');
+const result = document.getElementById('result');
+const seats = JSON.parse(localStorage.getItem('checkoutSeats') || '[]');
+if (!seats.length) { msg.textContent = 'Nessun posto selezionato'; msg.className = 'flash error'; form.style.display='none'; }
+form.onsubmit = async (e) => {
+  e.preventDefault();
+  const body = {
+    seats: seats,
+    name: document.getElementById('name').value,
+    surname: document.getElementById('surname').value,
+    email: document.getElementById('email').value,
+    phone: document.getElementById('phone').value
+  };
+  const r = await fetch('/api/book', { method: 'POST', body: JSON.stringify(body) });
+  const j = await r.json();
+  if (!j.ok) { msg.textContent = j.error || 'errore'; msg.className = 'flash error'; return; }
+  localStorage.removeItem('checkoutSeats');
+  form.style.display = 'none';
+  result.style.display = 'block';
+  result.innerHTML = '<h3>Prenotazione effettuata</h3>' + j.tickets.map(t => `<div style="margin-bottom:0.5rem"><strong>${t.ticket_number}</strong> - ${String.fromCharCode(65 + t.row)}${t.col + 1} <span class="qr">${t.qr}</span></div>`).join('');
+};
+</script>
+</body>
+</html>
