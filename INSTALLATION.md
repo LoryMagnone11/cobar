@@ -1,4 +1,4 @@
-# VERSION: 20261221.214256
+# VERSION: 20261221.220459
 
 # Installazione SMAtickets
 
@@ -30,8 +30,9 @@ npx wrangler d1 execute SMAtickets --file=./schema.sql
 Nel file `.dev.vars` (locale) o nelle impostazioni di Cloudflare Pages imposta:
 - `GOOGLE_CLIENT_ID` = tuo Client ID Google Cloud Console (per il login backend)
 - `EVENT_TITLE` e `EVENT_DATE` (già in `wrangler.toml`, sovrascrivibili)
+- `SMTP_SERVER`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM` = credenziali SMTP per l'invio delle email di prenotazione
 
-Per inviare email realmente, aggiungi un provider (es. Resend/SendGrid) in `functions/api/send-email.js`.
+> **Nota sicurezza:** tutti i token, le password e le chiavi API vanno inseriti **esclusivamente in variabili d'ambiente** su Cloudflare Pages (Settings > Environment variables) o in `.dev.vars` in locale. Non committare mai credenziali reali nel repository. Il file `data/smtp.json` è solo un template di riferimento.
 
 ## 5. Avvio in locale
 ```bash
@@ -48,4 +49,4 @@ git push origin main
 Connetti il repository a Cloudflare Pages; il build usa `functions/` e `public/`.
 
 ## Versione
-`20261221.214256` (presente in ogni file del progetto).
+`20261221.220459` (presente in ogni file del progetto).

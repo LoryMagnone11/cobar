@@ -1,4 +1,4 @@
-# VERSION: 20261221.214256
+# VERSION: 20261221.220459
 
 # SMAtickets
 
@@ -10,6 +10,11 @@ Applicazione per la distribuzione di biglietti teatrali su **Cloudflare Pages + 
 - **Database**: Cloudflare D1 (SQLite) tramite binding `DB` in `wrangler.toml`.
 - **Posti**: matrice definita in `data/seats.json`; blocchi temporanei (15 min) e prenotazioni in D1.
 - **Backend**: login con autenticazione Google (placeholder) e email abilitate in `data/allowed_emails.json`.
+- **SMTP**: configurazione template in `data/smtp.json`; credenziali reali solo in variabili d'ambiente (`SMTP_SERVER`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`).
+
+## Documentazione
+- `ARCHITECTURE.md` — logica e schematizzazione del progetto
+- `INSTALLATION.md` — procedura di installazione e deploy
 
 ## Endpoint principali
 | Metodo | Path | Descrizione |
@@ -30,7 +35,7 @@ Applicazione per la distribuzione di biglietti teatrali su **Cloudflare Pages + 
 | GET | `/api/allowed-emails` | Email abilitate al backend |
 
 ## Versione
-Formato: `<anno><mese><giorno>.<ora><minuto><secondo>` → `20261221.214256`. Presente in ogni file del progetto.
+Formato: `<anno><mese><giorno>.<ora><minuto><secondo>` → `20261221.220459`. Presente in ogni file del progetto.
 
 ## Database
 D1 gratuito di Cloudflare. Schema in `schema.sql` e `migrations/0001_initial.sql`.
