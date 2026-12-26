@@ -1,4 +1,4 @@
-# VERSION: 20261226.214934
+# VERSION: 20261226.215147
 
 # Sommario della sessione di sviluppo - SMATickets
 
@@ -9,7 +9,7 @@ Costruire un'applicazione per la distribuzione di biglietti teatrali su **Cloudf
 - Nome app: `SMATickets`
 - Nome database D1: `smatickets`
 - `database_id` D1: `686fc6b5-3a0b-4e6d-adb9-71c3ccdf1cf1`
-- Versione usata in ogni file: `20261226.214934` (formato `<anno><mese><giorno>.<ora><minuto><secondo>`)
+- Versione usata in ogni file: `20261226.215147` (formato `<anno><mese><giorno>.<ora><minuto><secondo>`)
 
 ## Struttura del progetto
 ```
@@ -88,7 +88,7 @@ Tabelle:
 ## Repository GitHub
 - URL: `https://github.com/LoryMagnone11/cobar`
 - Branch: `main`
-- Ultimo commit: `b8ec2dd` — *aggiorna database_id D1 e versioni v20261226.214934*
+- Ultimo commit: `b8ec2dd` — *aggiorna database_id D1 e versioni v20261226.215147*
 
 ## Passi mancanti per il deploy completo
 1. `npx wrangler d1 create smatickets` (se non già fatto) e aggiornare `database_id` in `wrangler.toml`
@@ -100,4 +100,4 @@ Tabelle:
 7. Test end-to-end in produzione
 
 ## File aggiornati durante la sessione
-Tutti i file del progetto contengono la riga di versione `20261226.214934`.
+Tutti i file del progetto contengono la riga di versione `20261226.215147`.

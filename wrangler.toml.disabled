@@ -1,6 +1,6 @@
 name = "smatickets"
 compatibility_date = "2026-12-21"
-version = "20261226.214934"
+version = "20261226.215147"
 
 [[pages]]
   functions = "./functions"

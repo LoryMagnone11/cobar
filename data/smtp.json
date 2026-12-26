@@ -1,5 +1,5 @@
 {
-  "_version": "20261226.214934",
+  "_version": "20261226.215147",
   "smtp": {
     "server": "smtp.example.com",
     "port": 587,

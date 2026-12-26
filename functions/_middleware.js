@@ -1,10 +1,10 @@
-// VERSION: 20261226.214934
+// VERSION: 20261226.215147
 export async function onRequest(context) {
   const { request, next } = context;
   const url = new URL(request.url);
-  const protected = url.pathname.startsWith('/backend') || url.pathname.startsWith('/api/');
+  const isProtected = url.pathname.startsWith('/backend') || url.pathname.startsWith('/api/');
   const open = ['/api/login', '/api/callback', '/api/seats', '/api/allowed-emails', '/api/verify'];
-  if (protected && !open.includes(url.pathname)) {
+  if (isProtected && !open.includes(url.pathname)) {
     const cookie = request.headers.get('Cookie') || '';
     const match = cookie.match(/session=([^;]+)/);
     if (!match) {
