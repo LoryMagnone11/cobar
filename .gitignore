@@ -1,6 +1,8 @@
-# VERSION: 20261221.224025
+# VERSION: 20261226.210754
 .node_modules/
 .wrangler/
 dev.vars
 .dist/
 .build/
+TOKEN.md
+CLOUDFLARE.md

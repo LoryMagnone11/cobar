@@ -1,4 +1,4 @@
-# VERSION: 20261221.224025
+# VERSION: 20261226.210754
 
 # Architettura SMATickets
 
@@ -73,6 +73,7 @@ Evento teatro → check-in biglietti all'ingresso
 - Esempio variabili: `SMTP_SERVER`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM`, `GOOGLE_CLIENT_ID`.
 - Il file `data/smtp.json` è solo un template; non contiene e non deve contenere credenziali reali.
 - Il cookie di sessione usa `HttpOnly; SameSite=Lax`.
+- I token di accesso (GitHub, Cloudflare) vanno salvati in file locali non tracciati: `TOKEN.md` e `CLOUDFLARE.md` (già in `.gitignore`). Non pusharli mai su GitHub.
 
 ## Database D1
 Tabelle:
@@ -80,4 +81,4 @@ Tabelle:
 - `locks`: seat_row, seat_col, locked_until (scadenza blocco 15 minuti)
 
 ## Versioning
-Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261221.224025`.
+Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261226.210754`.
