@@ -1,4 +1,4 @@
-# VERSION: 20261226.213903
+# VERSION: 20261226.214934
 
 # Installazione SMATickets
 
@@ -51,4 +51,4 @@ git push origin main
 Connetti il repository a Cloudflare Pages; il build usa `functions/` e `public/`.
 
 ## Versione
-`20261226.213903` (presente in ogni file del progetto).
+`20261226.214934` (presente in ogni file del progetto).

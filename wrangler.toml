@@ -1,10 +1,10 @@
-# VERSION: 20261226.213903
 name = "smatickets"
 compatibility_date = "2026-12-21"
+version = "20261226.214934"
 
 [[pages]]
   functions = "./functions"
-  wrangler_config = "./wrangler.toml"
+  pages_build_output_dir = "public"
 
 [[d1_databases]]
   binding = "DB"

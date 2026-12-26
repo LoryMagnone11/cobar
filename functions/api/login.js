@@ -1,4 +1,4 @@
-// VERSION: 20261226.213903
+// VERSION: 20261226.214934
 const ALLOWED = ['admin@SMATickets.it'];
 export async function onRequest(context) {
   const { env, request } = context;

@@ -1,4 +1,4 @@
-# VERSION: 20261226.213903
+# VERSION: 20261226.214934
 
 # Architettura SMATickets
 
@@ -81,4 +81,4 @@ Tabelle:
 - `locks`: seat_row, seat_col, locked_until (scadenza blocco 15 minuti)
 
 ## Versioning
-Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261226.213903`.
+Ogni file del progetto contiene una riga con la versione nel formato `<anno><mese><giorno>.<ora><minuto><secondo>`. Versione corrente: `20261226.214934`.
