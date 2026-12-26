@@ -1,4 +1,4 @@
-// VERSION: 20261226.211822
+// VERSION: 20261226.213903
 export async function onRequest(context) {
   const { env, request } = context;
   const { row, col } = await request.json();
